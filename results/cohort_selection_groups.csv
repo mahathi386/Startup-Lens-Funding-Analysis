@@ -1,0 +1,5 @@
+group,n,closed,closed_rate,median_anchor_year,median_age,pct_one_round,median_total_funding
+IN COHORT,21920,4133,0.189,2010.0,2.289,0.761,1800000.0
+alias_group_label_conflict,16,16,1.0,2011.0,5.211,0.5,6850000.0
+censored (<36m before snapshot),37045,2034,0.055,2014.0,2.423,0.6,1442676.0
+closed_status_contradicted_by_later_rounds,20,20,1.0,2010.5,2.364,0.7,6660000.0

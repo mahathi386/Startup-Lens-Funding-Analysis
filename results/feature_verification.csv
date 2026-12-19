@@ -1,0 +1,8 @@
+column,present,dtype,pct_missing,min,median,max,n_distinct
+country_name,True,object,11.2,,,,141
+company_age_years_at_anchor,True,float64,36.4,0.0,2.2888432580424367,59.279945242984255,4251
+legacy_funding_total_usd,True,float64,21.2,2.0,1800000.0,10664943639.0,6280
+legacy_funding_known,True,int64,0.0,0.0,1.0,1.0,2
+legacy_funding_rounds,True,int64,0.0,1.0,1.0,13.0,12
+months_first_to_last_round,True,float64,0.0,0.0,0.0,178.0041067761807,1903
+avg_months_between_rounds,True,float64,76.1,0.0,14.17659137577002,155.5975359342916,2278

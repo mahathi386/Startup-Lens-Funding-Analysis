@@ -1,0 +1,11 @@
+feature,value,n,closed_rate
+age missing,False,13944,0.172
+age missing,True,7976,0.217
+funding total unknown,False,17265,0.194
+funding total unknown,True,4655,0.167
+country missing,False,19467,0.173
+country missing,True,2453,0.309
+no category tag,False,20702,0.179
+no category tag,True,1218,0.357
+one-round company,False,5230,0.188
+one-round company,True,16690,0.189

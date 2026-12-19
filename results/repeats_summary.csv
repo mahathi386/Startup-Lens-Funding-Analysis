@@ -1,0 +1,9 @@
+feature_set,operating_point,n_splits,average_precision_mean,average_precision_std,roc_auc_mean,roc_auc_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std
+FS1_basic,threshold 0.5,6,0.288,0.001,0.639,0.001,0.261,0.002,0.571,0.004,0.358,0.002
+FS1_basic,tuned threshold,6,0.288,0.001,0.639,0.001,0.249,0.004,0.635,0.026,0.357,0.002
+FS2_basic+amount,threshold 0.5,6,0.294,0.002,0.648,0.001,0.27,0.001,0.582,0.002,0.369,0.001
+FS2_basic+amount,tuned threshold,6,0.294,0.002,0.648,0.001,0.261,0.004,0.622,0.018,0.368,0.002
+FS3_basic+amount+history,threshold 0.5,6,0.295,0.001,0.65,0.001,0.269,0.001,0.578,0.003,0.367,0.001
+FS3_basic+amount+history,tuned threshold,6,0.295,0.001,0.65,0.001,0.254,0.004,0.657,0.019,0.366,0.002
+FS3s_simpler(rounds only),threshold 0.5,6,0.295,0.0,0.651,0.0,0.271,0.001,0.585,0.003,0.37,0.002
+FS3s_simpler(rounds only),tuned threshold,6,0.295,0.0,0.651,0.0,0.261,0.003,0.626,0.019,0.369,0.002

@@ -1,0 +1,6 @@
+,log10_total,rounds,span_months,avg_gap_months,age
+log10_total,1.0,0.34,0.44,0.28,0.53
+rounds,0.34,1.0,0.5,-0.05,0.27
+span_months,0.44,0.5,1.0,0.81,0.57
+avg_gap_months,0.28,-0.05,0.81,1.0,0.47
+age,0.53,0.27,0.57,0.47,1.0
